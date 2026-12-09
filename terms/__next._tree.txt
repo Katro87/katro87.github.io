@@ -1,4 +1,4 @@
-:HL["/_next/static/css/799861254135bf3d.css","style"]
+:HL["/_next/static/chunks/3p72b1umavh4w.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"page","t":"d","k":"terms","s":["_not-found","_global-error","about","contact","faq","projects","robots.txt","services","sitemap.xml"]},"h":96,"c":"$Q2"}]]
-0:{"b":"Gxf9W918JUNQBdkY7SBa0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"page","t":"d","k":"terms","s":["about","contact","faq","projects","services"]},"h":96,"c":"$Q2"}]]
+0:{"b":"exk20xjuiOCQ4I6lfGjow","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
