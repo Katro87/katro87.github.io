@@ -57,4 +57,4 @@ The site provides guidance and authorized assistance, with qualified professiona
 - `python scripts/verify-export.py` checks every exported page, internal link, asset, fragment, H1, canonical URL and service-specific inquiry message.
 - Browser checks: directory search, category filtering, no-results state, reset, mobile drawer, Escape, and desktop services menu.
 - Homepage checked at 360, 768, 1024 and 1440 pixels with no horizontal overflow; service detail checked at 360 pixels. Main copy is 16px, with larger navigation and labels. Preserved portrait uses top alignment to retain the full head.
-- Dependency audit after upgrading to Next.js 16.4.0 reports no known vulnerabilities.
+- Dependency audit after upgrading to Next.js 16.5.1 reports no known vulnerabilities.
